@@ -1,6 +1,6 @@
 # 7187.bitmap — Bitcoin L1 Weekly Commitments Proof Index
 
-Generated at `2026-11-26T12:04:55+00:00` directly from **confirmed Bitcoin mainnet transaction witnesses**. Do not edit by hand — regenerate with `PYTHONPATH=src python3 scripts/publish_bitcoin_weekly_proofs.py --apply`.
+Generated at `2026-12-17T15:48:24+00:00` directly from **confirmed Bitcoin mainnet transaction witnesses**. Do not edit by hand — regenerate with `PYTHONPATH=src python3 scripts/publish_bitcoin_weekly_proofs.py --apply`.
 
 ## Strict On-Chain Disclosure Boundary
 
@@ -12,14 +12,14 @@ Generated at `2026-11-26T12:04:55+00:00` directly from **confirmed Bitcoin mainn
 
 - **Parent Bitmap**: `50123b2d404f0ca8d97d07a98bd897d748b2db3d611496fa4eb1288171e8ea61i0` (Bitcoin block `794524`)
 - **Strategy Passport**: `399fded9cb7caa4e0d3058d86e22cd5958b2dfd966d3e42f3dc4f36586417122i0` (Bitcoin block `956675`)
-- **Confirmed Weekly Commitments**: `19` (`2026-W28` .. `2026-W47`)
-- **Confirmed Weekly Reveals**: `18`
-- **Bitcoin Block Span**: `957422` → `976860`
-- **Total Committed Trades**: `1409`
-- **Latest On-Chain Strategy Index**: `90.9797` (weekly return `-5.3840%`)
+- **Confirmed Weekly Commitments**: `22` (`2026-W28` .. `2026-W50`)
+- **Confirmed Weekly Reveals**: `21`
+- **Bitcoin Block Span**: `957422` → `979770`
+- **Total Committed Trades**: `1842`
+- **Latest On-Chain Strategy Index**: `87.1726` (weekly return `0.9498%`)
 - **Deliberately Skipped Weeks**: `2026-W35`
-- **Index JSON SHA-256**: `sha256:109c7edb79f51915a3e3ff3950124d674b0bfa16afdbe6308ba97bc5acf593dd`
-- **OpenTimestamps Proof**: [`index.json.ots`](./index.json.ots) (submitted to 2 official OTS calendars)
+- **Index JSON SHA-256**: `sha256:4b356ae439d884ad3b43c9a2eaeb0a099aab25930a23de49a646594c83da6974`
+- **OpenTimestamps Proof**: [`index.json.ots`](./index.json.ots) (submitted to 4 official OTS calendars)
 
 ## Historical Chain Continuity Notes (Preserved Verbatim)
 
@@ -48,6 +48,9 @@ Generated at `2026-11-26T12:04:55+00:00` directly from **confirmed Bitcoin mainn
 | 2026-W45 | 2026-11-02..2026-11-06 | 54 | 96.4201 | 0.4683% | #974901 [`15a920070a…`](https://blockstream.info/tx/15a920070a987bc8f4ba084df4774680fa786a60d71a8473425e1d1afb5b52a9) | #974920 [`0d7f66be11…`](https://blockstream.info/tx/0d7f66be117cbe63744a70597a94e4a50bae56f4f394d45614be59ea6b95ff02) |
 | 2026-W46 | 2026-11-09..2026-11-13 | 151 | 96.1568 | -3.8232% | #975673 [`471e99a703…`](https://blockstream.info/tx/471e99a7037189ebeda0d33d691235f77188dc5c08dd20ab98001d6d07543a5a) | #975682 [`f88a3e6727…`](https://blockstream.info/tx/f88a3e672760b0cb84e645c4b411002fd24a98692fa9a04794ad64de729cad77) |
 | 2026-W47 | 2026-11-16..2026-11-20 | 147 | 90.9797 | -5.3840% | #976833 [`9992002e6d…`](https://blockstream.info/tx/9992002e6d862478a942d4adb8b6f3afb036b26dad9f2b64b1ca28b6ed4aa6d4) | #976860 [`d8917af885…`](https://blockstream.info/tx/d8917af88500640a0ddb7d7a8456ea1b73b9b7a070ebfe076765e330a81a384a) |
+| 2026-W48 | 2026-11-23..2026-11-27 | 181 | 87.7564 | -3.5429% | #977843 [`9162e591e4…`](https://blockstream.info/tx/9162e591e4f6844be505460cdcf42cde0e3dd0b72531a607a4915d8dd5616839) | #977861 [`b41a6747df…`](https://blockstream.info/tx/b41a6747dfb926666b14d6ca75cc15d5a586e4bb2fe878abd63af326539b231a) |
+| 2026-W49 | 2026-11-30..2026-12-04 | 121 | 86.3523 | -1.6001% | #978852 [`6d9841f700…`](https://blockstream.info/tx/6d9841f700dadb346419c7259e6cbad1f7e969145cb5d267b67cb6ffdcc4c5ff) | #978871 [`5d6d4fd938…`](https://blockstream.info/tx/5d6d4fd938ccdf8b2edea3fef24901ec955ec91199cc4c964ed39e4783543e52) |
+| 2026-W50 | 2026-12-07..2026-12-11 | 131 | 87.1726 | 0.9498% | #979750 [`be8eb91c90…`](https://blockstream.info/tx/be8eb91c90e31ba3bbafc708a86e418dc11be137e6a041a47b090e70ea266876) | #979770 [`978cecc3e4…`](https://blockstream.info/tx/978cecc3e4f9ea7ed4d6ec8e52459234d5cf7e4db4c3d2936fe2223ab24c2cc4) |
 
 ## Verify Independently
 

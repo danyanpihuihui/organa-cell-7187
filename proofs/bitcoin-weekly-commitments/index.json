@@ -1,7 +1,7 @@
 {
   "schema_version": "organa-bitcoin-weekly-commitments-index-v0.1",
   "coordinate": "7187.bitmap",
-  "generated_at_utc": "2026-11-26T12:04:55+00:00",
+  "generated_at_utc": "2026-12-17T15:48:24+00:00",
   "source_policy": "bitcoin-l1-confirmed-witness-only",
   "disclosure_level": "L1_PUBLIC_CHAIN_PROOF_MINIMAL",
   "excluded_fields_by_policy": [
@@ -33,22 +33,22 @@
     }
   },
   "summary": {
-    "total_confirmed_weeks": 19,
-    "total_confirmed_reveals": 18,
+    "total_confirmed_weeks": 22,
+    "total_confirmed_reveals": 21,
     "first_week": "2026-W28",
-    "last_week": "2026-W47",
+    "last_week": "2026-W50",
     "first_block_height": 957422,
-    "latest_block_height": 976860,
-    "total_committed_trades": 1409,
-    "latest_strategy_index": "90.9797",
-    "latest_weekly_return_pct": "-5.3840",
+    "latest_block_height": 979770,
+    "total_committed_trades": 1842,
+    "latest_strategy_index": "87.1726",
+    "latest_weekly_return_pct": "0.9498",
     "skipped_weeks": [
       "2026-W35"
     ]
   },
   "chain_continuity_audit": {
-    "checked_links": 10,
-    "exact_prev_commit_links": 9,
+    "checked_links": 13,
+    "exact_prev_commit_links": 12,
     "historical_pointer_notes": [
       {
         "week": "2026-W40",
@@ -1758,6 +1758,333 @@
         "commitment_ref_matches": true,
         "seed_block_height": 976839,
         "seed_block_hash": "0000000000000000000138b12fa22fd140fe2fb619348fab6f9c0b316a0ae20f",
+        "seed_delay_blocks": 6
+      },
+      "reveal_status": "confirmed-on-bitcoin-l1"
+    },
+    {
+      "week": "2026-W48",
+      "regime": "v2-weekly-operating",
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-27",
+      "trading_days": 5,
+      "weekly_trade_count": 181,
+      "commitment": {
+        "inscription_id": "9162e591e4f6844be505460cdcf42cde0e3dd0b72531a607a4915d8dd5616839i0",
+        "txid": "9162e591e4f6844be505460cdcf42cde0e3dd0b72531a607a4915d8dd5616839",
+        "confirmed": true,
+        "block_height": 977843,
+        "block_hash": "00000000000000000001ed18e6b1943beca5c724037e00c734d3ad61f6bd3255",
+        "block_time_utc": "2026-11-27T20:10:11+00:00",
+        "content_type": "text/plain;charset=utf-8",
+        "byte_length": 6532,
+        "payload_sha256": "sha256:2ff0228deb596a8afcbebf0f3de75e6057c3d709fd2d2260cac76442f4766481",
+        "onchain_parents": [
+          "50123b2d404f0ca8d97d07a98bd897d748b2db3d611496fa4eb1288171e8ea61i0"
+        ],
+        "parent_7187_verified": true,
+        "schema_version": "1.2.0",
+        "weekly_trade_pool_root": "sha256:8299af5eb65a1e2dfb11ae7b74cd2b236854eb012b574ef2d0ecc5104d7c58b8",
+        "previous_weekly_commitment_inscription_id": "9992002e6d862478a942d4adb8b6f3afb036b26dad9f2b64b1ca28b6ed4aa6d4i0",
+        "pointer_status": "exact-previous-week-commitment"
+      },
+      "index_metrics": {
+        "prior_strategy_index": "90.9797",
+        "week_start_strategy_index": "90.9366",
+        "week_end_strategy_index": "87.7564",
+        "weekly_return_pct": "-3.5429"
+      },
+      "daily_hashes": [
+        {
+          "date": "2026-11-23",
+          "trade_count": 19,
+          "strategy_index": "90.9366",
+          "daily_return_pct": "-0.0474",
+          "daily_child_hash": "sha256:0bf69f3c5835c45d1ab59639d8b74e959d373896423a593b505590e5a333cd4d",
+          "evidence_hash": "sha256:84d34047f554c013463d6835a7e1b7d010b3ea0a9f5691ecf2ecef8d42703e7e",
+          "public_trade_merkle_root": "sha256:a0b854c060cfb4b48acab97218941886c46eddd56cf8a0d9dc6716c07633a55b",
+          "ordered_trade_merkle_root": "sha256:df65546935693a8d7afd4c46963fa18f1074f7e29bdb83d63e3f9e02e162bf50",
+          "position_episode_merkle_root": "sha256:8f12800e55edae714b5640483adb105c38bc17fafbbe5d88de521483a21cf1e6"
+        },
+        {
+          "date": "2026-11-24",
+          "trade_count": 46,
+          "strategy_index": "89.7497",
+          "daily_return_pct": "-1.3052",
+          "daily_child_hash": "sha256:6e4b76a6b74efa72fe51d1fea1444ae8dcf9af61c9a8f525ff2714ae6cce4172",
+          "evidence_hash": "sha256:b558fffad78bf255ad0a5ad748f4bf6f9b807ae2a92e8a4cb72d28a8fccfdc0b",
+          "public_trade_merkle_root": "sha256:4a8c3ec598eaceea459a959af2ae5c4f66ad18aaefdd93a19c926f03e7fc8cb0",
+          "ordered_trade_merkle_root": "sha256:abda601772722f12640a0c9b3281aafe6b5a8b00452c74119abe653cca33cfd4",
+          "position_episode_merkle_root": "sha256:eb8ec25ad56b9f4d59ad936c2b799dd6a1c98c551df7c7756daee56d381bbdf6"
+        },
+        {
+          "date": "2026-11-25",
+          "trade_count": 68,
+          "strategy_index": "86.9607",
+          "daily_return_pct": "-3.1075",
+          "daily_child_hash": "sha256:c2e9edb0bf766ae8708a2319ad0cccd3b8801d1819f93699bee16d5f52815941",
+          "evidence_hash": "sha256:98a2692fa3669cd549e39f91814f7dfd4a1a61236c114930b9857bafa0086043",
+          "public_trade_merkle_root": "sha256:3b1e5559ea40f0e8549ecc71e5602ab5458542dfed67a9b420597673389dd791",
+          "ordered_trade_merkle_root": "sha256:5787a6a899e492a0ce4ba83107cfc7426291329d4cb897ca27a69f748d9cb6dc",
+          "position_episode_merkle_root": "sha256:5fe3da67ef031055ea5ead360d19f518ece497c4df4c5fb998d11d5c11384b8c"
+        },
+        {
+          "date": "2026-11-26",
+          "trade_count": 21,
+          "strategy_index": "87.5447",
+          "daily_return_pct": "0.6716",
+          "daily_child_hash": "sha256:03030ddebffcce84d84a6ef024098eaa981d9436bc9df37e52220ae36bbb6e95",
+          "evidence_hash": "sha256:b38fb333dce5521111101ab9eded65921046c9043db4566c945de7e0d2f37b74",
+          "public_trade_merkle_root": "sha256:0dae7fba4fd9b85ff2b81f784f51997090a52901c41ca8e52e5b65ace559be24",
+          "ordered_trade_merkle_root": "sha256:c829d5856ab0b8024cffc04e9c41717d791080bf17e11813a7e8b447152333b2",
+          "position_episode_merkle_root": "sha256:132a6c0497ebe0a1174e2a2b560d5f257b963886cb981f69f3b7345820c7e9c9"
+        },
+        {
+          "date": "2026-11-27",
+          "trade_count": 27,
+          "strategy_index": "87.7564",
+          "daily_return_pct": "0.2418",
+          "daily_child_hash": "sha256:ca9ee6148c111472d4cae18bcca2c8f53970685013417cb15a3b3fa47745197f",
+          "evidence_hash": "sha256:d9a2da35eab029b4d9f62ec92abff0a00f82e16287e3b55d22040ac44b846324",
+          "public_trade_merkle_root": "sha256:e58e228ad8321ea2924a59fd3dfc1b3ab540ca79d9856ebadefdda9a8234f079",
+          "ordered_trade_merkle_root": "sha256:b4c53b3cc559d27d364c0000b345ba562883b44b7cea0c46cee0ca77554e4a34",
+          "position_episode_merkle_root": "sha256:ebb5cf8f48d06a8acfad4b7cde18bf52aaf17dbb0dae4e4c8eaf9def26c9ca1e"
+        }
+      ],
+      "reveal": {
+        "inscription_id": "b41a6747dfb926666b14d6ca75cc15d5a586e4bb2fe878abd63af326539b231ai0",
+        "txid": "b41a6747dfb926666b14d6ca75cc15d5a586e4bb2fe878abd63af326539b231a",
+        "confirmed": true,
+        "block_height": 977861,
+        "block_hash": "00000000000000000000b4ea4693760883b143d42eed4cc6fbd140e2958a93b7",
+        "block_time_utc": "2026-11-27T22:41:53+00:00",
+        "byte_length": 2389,
+        "payload_sha256": "sha256:4252db87d059a8129950f355c33b6735043c83bfaeab8afeac6da145395b3e93",
+        "onchain_parents": [
+          "50123b2d404f0ca8d97d07a98bd897d748b2db3d611496fa4eb1288171e8ea61i0"
+        ],
+        "parent_7187_verified": true,
+        "commitment_ref_matches": true,
+        "seed_block_height": 977849,
+        "seed_block_hash": "00000000000000000001c59f21603cef95bc8d61ce3dbe3b0f267b7ba93c0581",
+        "seed_delay_blocks": 6
+      },
+      "reveal_status": "confirmed-on-bitcoin-l1"
+    },
+    {
+      "week": "2026-W49",
+      "regime": "v2-weekly-operating",
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-04",
+      "trading_days": 5,
+      "weekly_trade_count": 121,
+      "commitment": {
+        "inscription_id": "6d9841f700dadb346419c7259e6cbad1f7e969145cb5d267b67cb6ffdcc4c5ffi0",
+        "txid": "6d9841f700dadb346419c7259e6cbad1f7e969145cb5d267b67cb6ffdcc4c5ff",
+        "confirmed": true,
+        "block_height": 978852,
+        "block_hash": "00000000000000000000eb8da7cda67b9671c1bb189a51f1346521ebb86d255c",
+        "block_time_utc": "2026-12-05T07:57:15+00:00",
+        "content_type": "text/plain;charset=utf-8",
+        "byte_length": 6534,
+        "payload_sha256": "sha256:fc262938951d951276d17df2a04862703bf6a6f111847d72f24a821cc33cc2bc",
+        "onchain_parents": [
+          "50123b2d404f0ca8d97d07a98bd897d748b2db3d611496fa4eb1288171e8ea61i0"
+        ],
+        "parent_7187_verified": true,
+        "schema_version": "1.2.0",
+        "weekly_trade_pool_root": "sha256:ab21ffda8e613956b1d9bbcea9128aa5cce505629e239c44eeca4a12e73e2dc5",
+        "previous_weekly_commitment_inscription_id": "9162e591e4f6844be505460cdcf42cde0e3dd0b72531a607a4915d8dd5616839i0",
+        "pointer_status": "exact-previous-week-commitment"
+      },
+      "index_metrics": {
+        "prior_strategy_index": "87.7564",
+        "week_start_strategy_index": "89.4617",
+        "week_end_strategy_index": "86.3523",
+        "weekly_return_pct": "-1.6001"
+      },
+      "daily_hashes": [
+        {
+          "date": "2026-11-30",
+          "trade_count": 19,
+          "strategy_index": "89.4617",
+          "daily_return_pct": "1.9432",
+          "daily_child_hash": "sha256:9ef12b7db2185a57d3060f4fcb1da5c3a467d8a57624a300e29560e5bbabb438",
+          "evidence_hash": "sha256:1282de620917f82b4ea2d6cbedeeda16aa0e0c7876a98149051588e6e0f48c97",
+          "public_trade_merkle_root": "sha256:b4a8974bcef9ca040f8e049cc8833fc03ef3bc03a9c42002b83efcffbd438fe8",
+          "ordered_trade_merkle_root": "sha256:02e36e0752f0f4d88d12f9b852ab955b7ad48a432ec0c7d981afb0148f181916",
+          "position_episode_merkle_root": "sha256:bdfb59b55e3cb30bc55816fdbd2b5c79b5f19c30a23e13c8a4cde5ef1b03a2cb"
+        },
+        {
+          "date": "2026-12-01",
+          "trade_count": 18,
+          "strategy_index": "88.4612",
+          "daily_return_pct": "-1.1184",
+          "daily_child_hash": "sha256:140dd31ddbaab9cc61f8cbd393ff8bd614e106f1ea2bc5322904a09bd6ce2995",
+          "evidence_hash": "sha256:d375723120e446e5b22a79e5e4700d8c5929b1bd6a3c69afddb818c4181ab766",
+          "public_trade_merkle_root": "sha256:dfad981217fac7b6f3fa6d47e1eb318d55473ca78ba92a02e83a009b75ba8b22",
+          "ordered_trade_merkle_root": "sha256:a568b04617881e2d28c24b5d8d3606ca73e04cafa22049bcd696006c07d62856",
+          "position_episode_merkle_root": "sha256:d8aef9a180c29094e5b56fcd96c649f217cc8d92e04e650a41ad39622d77211f"
+        },
+        {
+          "date": "2026-12-02",
+          "trade_count": 27,
+          "strategy_index": "88.2750",
+          "daily_return_pct": "-0.2105",
+          "daily_child_hash": "sha256:a65cff0294b5230effdc4826572f6cc5d29bdb8bb672956b5b9183c92fd1106a",
+          "evidence_hash": "sha256:078fd014efdbb9e6e4f8f66309d4872ff689b6e076531b1f7618e36829005c10",
+          "public_trade_merkle_root": "sha256:744352053c0739e1d456c8457d1a893153d8ae6c45e97915abf52b5b34a5fc0c",
+          "ordered_trade_merkle_root": "sha256:4c6e83efb5e9b104d799006bb2a1b6d08a8975a4c9a86d1006e059cc59966b8e",
+          "position_episode_merkle_root": "sha256:6a4efc7d356538a259ff2a23ff0cc282f0fe341c77da86da214b31894a244695"
+        },
+        {
+          "date": "2026-12-03",
+          "trade_count": 33,
+          "strategy_index": "88.0454",
+          "daily_return_pct": "-0.2601",
+          "daily_child_hash": "sha256:26810bd8d0439e56bfa8b55b0679b195c084c4d6f241e3d39ead1853073608db",
+          "evidence_hash": "sha256:9ed229507d6449c21306551493ab4368486bf289c13b9760ab865ee05a4e3dd4",
+          "public_trade_merkle_root": "sha256:2a74a701e154b3a4cb9c78ea2bd20a5b0d14cf7cef34338ea56f480c5343b579",
+          "ordered_trade_merkle_root": "sha256:b3e8f5b4d5db871d8079eb87cec4a82f03c8af1f32c8f98c375d23a8885c2541",
+          "position_episode_merkle_root": "sha256:1cf030ed6967933d3365df346ca896e3c86d9da1592833228b034b37c8caf41c"
+        },
+        {
+          "date": "2026-12-04",
+          "trade_count": 24,
+          "strategy_index": "86.3523",
+          "daily_return_pct": "-1.9230",
+          "daily_child_hash": "sha256:652613df3ee02d2a5dad1b21c4b91b8cc10feb07ec9ce7e7165d9e419e0aa5aa",
+          "evidence_hash": "sha256:65b0c4334da2084a4f1d6384d21a249fa3bbd2353fccfa62e6e01b9028beee5e",
+          "public_trade_merkle_root": "sha256:d7776a698c3f6421cf084c2fb76f457aea267c07eafe185f55ea31d4fbd63a6c",
+          "ordered_trade_merkle_root": "sha256:5ff9cd8f980323c322a01aff26a9355858ef9456930bb780e81186ad3144d52a",
+          "position_episode_merkle_root": "sha256:847358f783564584222ae49efa8418880fd9bfe276da7064caad365efff0e74e"
+        }
+      ],
+      "reveal": {
+        "inscription_id": "5d6d4fd938ccdf8b2edea3fef24901ec955ec91199cc4c964ed39e4783543e52i0",
+        "txid": "5d6d4fd938ccdf8b2edea3fef24901ec955ec91199cc4c964ed39e4783543e52",
+        "confirmed": true,
+        "block_height": 978871,
+        "block_hash": "0000000000000000000165fe23f5b8908ee0dbc39fc2a445b1d6ee521012e06e",
+        "block_time_utc": "2026-12-05T10:53:51+00:00",
+        "byte_length": 2275,
+        "payload_sha256": "sha256:87e34b6150551a004dd605c0c8473c82b04a5e020b7d3338a1526d869e1d97e7",
+        "onchain_parents": [
+          "50123b2d404f0ca8d97d07a98bd897d748b2db3d611496fa4eb1288171e8ea61i0"
+        ],
+        "parent_7187_verified": true,
+        "commitment_ref_matches": true,
+        "seed_block_height": 978858,
+        "seed_block_hash": "00000000000000000000d77ca97e9c9a47d4bc40ae278a33d94ce17dce4028eb",
+        "seed_delay_blocks": 6
+      },
+      "reveal_status": "confirmed-on-bitcoin-l1"
+    },
+    {
+      "week": "2026-W50",
+      "regime": "v2-weekly-operating",
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-11",
+      "trading_days": 5,
+      "weekly_trade_count": 131,
+      "commitment": {
+        "inscription_id": "be8eb91c90e31ba3bbafc708a86e418dc11be137e6a041a47b090e70ea266876i0",
+        "txid": "be8eb91c90e31ba3bbafc708a86e418dc11be137e6a041a47b090e70ea266876",
+        "confirmed": true,
+        "block_height": 979750,
+        "block_hash": "0000000000000000000082ebec33e8f48a85e03bdf179360b3326b11d729b6e0",
+        "block_time_utc": "2026-12-12T04:03:03+00:00",
+        "content_type": "text/plain;charset=utf-8",
+        "byte_length": 6527,
+        "payload_sha256": "sha256:de9a6271f769be10c334117bc5faeb535335df27444a5c33e8b86aafe9e93579",
+        "onchain_parents": [
+          "50123b2d404f0ca8d97d07a98bd897d748b2db3d611496fa4eb1288171e8ea61i0"
+        ],
+        "parent_7187_verified": true,
+        "schema_version": "1.2.0",
+        "weekly_trade_pool_root": "sha256:cf37d8ac33b8411e4471d4e9a58bcd887539cb5fa72bd835fa9c9ef7880faf6f",
+        "previous_weekly_commitment_inscription_id": "6d9841f700dadb346419c7259e6cbad1f7e969145cb5d267b67cb6ffdcc4c5ffi0",
+        "pointer_status": "exact-previous-week-commitment"
+      },
+      "index_metrics": {
+        "prior_strategy_index": "86.3523",
+        "week_start_strategy_index": "85.8768",
+        "week_end_strategy_index": "87.1726",
+        "weekly_return_pct": "0.9498"
+      },
+      "daily_hashes": [
+        {
+          "date": "2026-12-07",
+          "trade_count": 26,
+          "strategy_index": "85.8768",
+          "daily_return_pct": "-0.5507",
+          "daily_child_hash": "sha256:a3d4c0fd111e58fa7a28264ea5d4c141dac087ff00ffed33157d331b0f42e958",
+          "evidence_hash": "sha256:4eb2cb018a46a998fb4294957c0048eef69d058e8baf906ee67661323d51a211",
+          "public_trade_merkle_root": "sha256:387239add9ddaec288fa24cca16188566f3f55d73399045c9f8e27c2c19ad65a",
+          "ordered_trade_merkle_root": "sha256:ec196d6b1234de3985d04c6b1557b11490fc5cbc2be49d47fdf4517c5cc8fa6c",
+          "position_episode_merkle_root": "sha256:fe7a1222e05504a0780686df1e7ff196e60cd7e24423cc5a085dd388891e2203"
+        },
+        {
+          "date": "2026-12-08",
+          "trade_count": 27,
+          "strategy_index": "85.7395",
+          "daily_return_pct": "-0.1599",
+          "daily_child_hash": "sha256:0abef0aa0a739c2df881e19563e1fd0c842bde0f2f8ab126abde88dbf28e0ed3",
+          "evidence_hash": "sha256:c5da5c3507d57ed5784a1890cd4ffe9c4be803cf71b5a883f69cfde1559c9710",
+          "public_trade_merkle_root": "sha256:3053e467fea9629d153b4690b866d003f3311fd007562c37f7e18e645275f64b",
+          "ordered_trade_merkle_root": "sha256:2572464a98ab398e8bd6d500c9336b3bae41f465547c7231e90acbb455aca7fd",
+          "position_episode_merkle_root": "sha256:1d71b95043faa444f2a259907d390485b978b6101f983f7f028e503a1ed6483f"
+        },
+        {
+          "date": "2026-12-09",
+          "trade_count": 31,
+          "strategy_index": "85.8765",
+          "daily_return_pct": "0.1598",
+          "daily_child_hash": "sha256:2201bcea2d3cdbbda460156ed27af9edfce3dfe0e615ec018360a90ade98f840",
+          "evidence_hash": "sha256:3f33c1b449204b56a61db5153dbb5654b9e8d52b54b943f46bb32dc41f017599",
+          "public_trade_merkle_root": "sha256:049885ef2b6e24ad7757451c47d120c93f6464c5e63259c4fde6bc1a3f6a3d8c",
+          "ordered_trade_merkle_root": "sha256:faf4c0d09cf2ea68c5bba3e3d74f770709d94255dc2012981c970fbb6c923ce7",
+          "position_episode_merkle_root": "sha256:7cd0aeb57e0e45ec03dc45c713c6a5f7782bc066eac3fa5083508ace57ed18ef"
+        },
+        {
+          "date": "2026-12-10",
+          "trade_count": 24,
+          "strategy_index": "86.8914",
+          "daily_return_pct": "1.1818",
+          "daily_child_hash": "sha256:9d3cb82f508c5724ae28bbdbeca7b7d06d303286ac6d401b6fc7feb017a9a0a3",
+          "evidence_hash": "sha256:0cac37a0c7595dd8fc73c1e6f1c6c87cefc3da9da81cc013e2f5bb57e9ec1a0c",
+          "public_trade_merkle_root": "sha256:30b3c2efee35d5d884dd58003b886020cf837c413af9fc53e8881396a76e6fa4",
+          "ordered_trade_merkle_root": "sha256:eba88c1c6720f912e35041b3ad843dc4b8e3de9e17bc95e3640a9cab3096ac33",
+          "position_episode_merkle_root": "sha256:581f78f7d1d54e55d01c8d5b50e0f4825dc7d06f1ff249b8fbaa2b890edd178d"
+        },
+        {
+          "date": "2026-12-11",
+          "trade_count": 23,
+          "strategy_index": "87.1726",
+          "daily_return_pct": "0.3236",
+          "daily_child_hash": "sha256:2d7b4d67a7babc2a4f52fe4c1f0a47c34f0c34d1d087117d2b16f6b2a3d1ee6b",
+          "evidence_hash": "sha256:5d464f388f7fc00bf362676dc6b30ad6db0ad9a09fd9ab513ec14fc74f61b7ad",
+          "public_trade_merkle_root": "sha256:602bc12433b5f768275460ea60f2caac769b9f1c26cd8a39d7328785aadb227c",
+          "ordered_trade_merkle_root": "sha256:3e6176a62eb2ec06430351d4a6a31efcf1d7bc167e6fd81601857534fa1cba55",
+          "position_episode_merkle_root": "sha256:089493a15620ef2bb759f6e622f39d3b369d2328d450573f61a5a235a769e6cc"
+        }
+      ],
+      "reveal": {
+        "inscription_id": "978cecc3e4f9ea7ed4d6ec8e52459234d5cf7e4db4c3d2936fe2223ab24c2cc4i0",
+        "txid": "978cecc3e4f9ea7ed4d6ec8e52459234d5cf7e4db4c3d2936fe2223ab24c2cc4",
+        "confirmed": true,
+        "block_height": 979770,
+        "block_hash": "000000000000000000012f86dc7f7ecd8159ac6d829311c6a9505837db74e934",
+        "block_time_utc": "2026-12-12T06:59:10+00:00",
+        "byte_length": 2388,
+        "payload_sha256": "sha256:9a50b4aacbc057621bc54e86b287603bf4306a1f68f606dd0dfdbbf837c559b4",
+        "onchain_parents": [
+          "50123b2d404f0ca8d97d07a98bd897d748b2db3d611496fa4eb1288171e8ea61i0"
+        ],
+        "parent_7187_verified": true,
+        "commitment_ref_matches": true,
+        "seed_block_height": 979756,
+        "seed_block_hash": "00000000000000000001b8649e3f79079d419bccfad9d412c5321de90a63f626",
         "seed_delay_blocks": 6
       },
       "reveal_status": "confirmed-on-bitcoin-l1"

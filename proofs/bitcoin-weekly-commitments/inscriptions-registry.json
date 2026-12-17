@@ -102,6 +102,21 @@
       "week": "2026-W47",
       "commitment_inscription_id": "9992002e6d862478a942d4adb8b6f3afb036b26dad9f2b64b1ca28b6ed4aa6d4i0",
       "reveal_inscription_id": "d8917af88500640a0ddb7d7a8456ea1b73b9b7a070ebfe076765e330a81a384ai0"
+    },
+    {
+      "week": "2026-W48",
+      "commitment_inscription_id": "9162e591e4f6844be505460cdcf42cde0e3dd0b72531a607a4915d8dd5616839i0",
+      "reveal_inscription_id": "b41a6747dfb926666b14d6ca75cc15d5a586e4bb2fe878abd63af326539b231ai0"
+    },
+    {
+      "week": "2026-W49",
+      "commitment_inscription_id": "6d9841f700dadb346419c7259e6cbad1f7e969145cb5d267b67cb6ffdcc4c5ffi0",
+      "reveal_inscription_id": "5d6d4fd938ccdf8b2edea3fef24901ec955ec91199cc4c964ed39e4783543e52i0"
+    },
+    {
+      "week": "2026-W50",
+      "commitment_inscription_id": "be8eb91c90e31ba3bbafc708a86e418dc11be137e6a041a47b090e70ea266876i0",
+      "reveal_inscription_id": "978cecc3e4f9ea7ed4d6ec8e52459234d5cf7e4db4c3d2936fe2223ab24c2cc4i0"
     }
   ]
 }
